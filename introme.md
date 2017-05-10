@@ -1,6 +1,7 @@
 # 历程：
 2010@xunlei
 * game dev
+
 2013@alibaba
 * 行业产品DEV
 * 电商平台项目经理
