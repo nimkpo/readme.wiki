@@ -15,4 +15,4 @@
 # 运维shell
 
 # DOCKER
- * [xibian.bid](https://xibian.bid)
+ * [xibian.bid](https://gitlab.xibian.bid)
