@@ -4,9 +4,9 @@
 # JAVA
  * idea
  * grande
- * andriod studio
  * [spring](spring)
 # +ANDRIOD
+ * andriod studio
 # +IOS
   * xcode
 # PHP
