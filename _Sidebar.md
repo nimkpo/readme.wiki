@@ -2,6 +2,11 @@
    * [intro](introme)
 
 # JAVA
+ * idea
+ * grande
+ * andriod studio
+
+# +ANDRIOD
 
 # PHP
 
