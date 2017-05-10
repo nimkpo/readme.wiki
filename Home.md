@@ -1,4 +1,4 @@
-# 文章
-* 1
-* 2
-* 3
+# plan
+* idea
+* grandle
+* andriod studio
